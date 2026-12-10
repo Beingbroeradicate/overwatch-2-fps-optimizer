@@ -1,0 +1,16 @@
+overwatch-2
+overwatch-2-windows
+overwatch-2-offline
+overwatch-2-tool
+fps-optimizer
+performance
+config-optimizer
+overwatch-2-graphics-settings
+overwatch-2-performance-presets
+overwatch-2-config-tweaker
+overwatch-2-fps-optimizer
+overwatch-2-fps-optimizer-windows
+overwatch-2-hardware-presets
+overwatch-2-cache-cleanup
+overwatch-2-frametime-log
+overwatch-2-config-backup

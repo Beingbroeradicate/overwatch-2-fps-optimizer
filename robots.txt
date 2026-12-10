@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://beingbroeradicate.github.io/overwatch-2-fps-optimizer/sitemap.xml
